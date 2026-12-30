@@ -1,11 +1,19 @@
 # Hi, I'm edewemund
 
-I make small apps and websites that are friendly to use.
+I make small apps, games and websites that are friendly to use.
 
-## Willy
+## Projects
+
+### [Willy](https://github.com/edewemund/willy)
 
 [![Willy, a tiny robot for your Windows laptop](https://raw.githubusercontent.com/edewemund/willy/main/assets/share.png)](https://edewemund.github.io/willy/)
 
-A tiny robot that lives on your laptop screen and keeps you company. It holds your copies, converts files, reminds you of things and brings popcorn when you watch a video. It's free and works offline.
+A tiny robot that lives on your laptop screen and keeps you company. It holds your copies, converts files, reminds you of things and brings popcorn when you watch a video. Free and offline, for Windows.
 
-[Website and video](https://edewemund.github.io/willy/) · [Download for Windows](https://github.com/edewemund/willy/releases/latest) · [Repository](https://github.com/edewemund/willy)
+[Website and video](https://edewemund.github.io/willy/) · [Download](https://github.com/edewemund/willy/releases/latest)
+
+| [WiFiSense](https://github.com/edewemund/wifisense) | [Wolf in the Barn](https://github.com/edewemund/wolf-in-the-barn) |
+| --- | --- |
+| [![WiFiSense's live dashboard](https://raw.githubusercontent.com/edewemund/wifisense/main/docs/dashboard.jpg)](https://github.com/edewemund/wifisense) | [![A field of sheep, pigs and chickens in Wolf in the Barn](https://raw.githubusercontent.com/edewemund/wolf-in-the-barn/main/docs/game.jpg)](https://github.com/edewemund/wolf-in-the-barn) |
+| Detects movement in a room from your laptop's WiFi signal, with no camera. You can record your own examples and train a model on them. | An online party game. Wolves hide among the sheep and copy the animals, and one farmer tries to spot them. |
+| Python, scikit-learn | Node.js, WebSockets, Canvas |
