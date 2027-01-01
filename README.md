@@ -23,3 +23,7 @@ A tiny robot that lives on your laptop screen and keeps you company. It holds yo
 | [![Two songs loaded on BEATME's decks](https://raw.githubusercontent.com/edewemund/beatme/main/docs/beatme.jpg)](https://edewemund.github.io/beatme/) | [![A medium Sudoku puzzle with pencil notes](https://raw.githubusercontent.com/edewemund/sudoku/main/docs/sudoku.jpg)](https://edewemund.github.io/sudoku/) |
 | A DJ app in your browser. Mix two songs yourself or let Auto-DJ match the beat and do it for you. [Try it](https://edewemund.github.io/beatme/) | A clean Sudoku game with notes, undo and dark mode, all in one file. [Play it](https://edewemund.github.io/sudoku/) |
 | React, TypeScript, Web Audio | HTML, CSS, JavaScript |
+
+| [Tower Waiter](https://github.com/edewemund/tower-waiter) | |
+| --- | --- |
+| [![A waiter carrying a tall, leaning tower of drinks](https://raw.githubusercontent.com/edewemund/tower-waiter/main/docs/tower-waiter.jpg)](https://tower-waiter.netlify.app/) | A balancing game. Carry 16 drinks through a busy restaurant, alone or with a friend on the same device. [Play it](https://tower-waiter.netlify.app/)<br><br>JavaScript, Canvas, Web Audio |
