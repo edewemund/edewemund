@@ -1,6 +1,6 @@
-# Hi, I'm edewemund
+# Hi, I'm EddyBoy
 
-I make small apps, games and websites that are friendly to use.
+Life's an adventure, so I make things along the way. Some work, some explode, all of them teach me something. Curious first, coder second.
 
 ## Projects
 
@@ -14,8 +14,8 @@ A tiny robot that lives on your laptop screen and keeps you company. It holds yo
 
 | [WiFiSense](https://github.com/edewemund/wifisense) | [Wolf in the Barn](https://github.com/edewemund/wolf-in-the-barn) |
 | --- | --- |
-| [![WiFiSense's live dashboard](https://raw.githubusercontent.com/edewemund/wifisense/main/docs/dashboard.jpg)](https://github.com/edewemund/wifisense) | [![A field of sheep, pigs and chickens in Wolf in the Barn](https://raw.githubusercontent.com/edewemund/wolf-in-the-barn/main/docs/game.jpg)](https://github.com/edewemund/wolf-in-the-barn) |
-| Detects movement in a room from your laptop's WiFi signal, with no camera. You can record your own examples and train a model on them. | An online party game. Wolves hide among the sheep and copy the animals, and one farmer tries to spot them. |
+| [![WiFiSense's live dashboard](https://raw.githubusercontent.com/edewemund/wifisense/main/docs/dashboard.jpg)](https://github.com/edewemund/wifisense) | [![A field of sheep, pigs and chickens in Wolf in the Barn](https://raw.githubusercontent.com/edewemund/wolf-in-the-barn/main/docs/game.jpg)](https://wolf-in-the-barn.onrender.com/) |
+| Detects movement in a room from your laptop's WiFi signal, with no camera. You can record your own examples and train a model on them. | An online party game. Wolves hide among the sheep and copy the animals, and one farmer tries to spot them. [Play it](https://wolf-in-the-barn.onrender.com/) |
 | Python, scikit-learn | Node.js, WebSockets, Canvas |
 
 | [BEATME](https://github.com/edewemund/beatme) | [Sudoku](https://github.com/edewemund/sudoku) |
@@ -24,6 +24,8 @@ A tiny robot that lives on your laptop screen and keeps you company. It holds yo
 | A DJ app in your browser. Mix two songs yourself or let Auto-DJ match the beat and do it for you. [Try it](https://edewemund.github.io/beatme/) | A clean Sudoku game with notes, undo and dark mode, all in one file. [Play it](https://edewemund.github.io/sudoku/) |
 | React, TypeScript, Web Audio | HTML, CSS, JavaScript |
 
-| [Tower Waiter](https://github.com/edewemund/tower-waiter) | |
+| [Tower Waiter](https://github.com/edewemund/tower-waiter) | Eddy Working City |
 | --- | --- |
-| [![A waiter carrying a tall, leaning tower of drinks](https://raw.githubusercontent.com/edewemund/tower-waiter/main/docs/tower-waiter.jpg)](https://tower-waiter.netlify.app/) | A balancing game. Carry 16 drinks through a busy restaurant, alone or with a friend on the same device. [Play it](https://tower-waiter.netlify.app/)<br><br>JavaScript, Canvas, Web Audio |
+| [![A waiter carrying a tall, leaning tower of drinks](https://raw.githubusercontent.com/edewemund/tower-waiter/main/docs/tower-waiter.jpg)](https://tower-waiter.netlify.app/) | A little city you can walk around, where every building is one of my projects. The public version is still being built. |
+| A balancing game. Carry 16 drinks through a busy restaurant, alone or with a friend on the same device. [Play it](https://tower-waiter.netlify.app/) | Link coming when the gates open. |
+| JavaScript, Canvas, Web Audio | HTML, JavaScript |
